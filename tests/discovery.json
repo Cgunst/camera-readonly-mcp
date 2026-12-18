@@ -1,0 +1,11 @@
+{
+  "onvif": {
+    "status": "answered",
+    "manufacturer": "Example",
+    "model": null,
+    "firmware": null
+  },
+  "reolink_https": {
+    "status": "untrusted certificate; login not sent"
+  }
+}
